@@ -42,7 +42,15 @@
     "data": "2026-07-28",
     "categoria": "Guias",
     "imagem": "sedas",
-    "conteudo": "O papel muda completamente a experiência. Gramaturas menores queimam mais devagar e interferem menos no sabor; papéis de arroz deixam quase nenhuma cinza; o cânhamo tem estrutura mais firme e é mais fácil de manusear. O tamanho define a quantidade: 1 1/4 para uso individual, king size para compartilhar, rolls quando você quer liberdade total."
+    "conteudo": "O papel muda completamente a experiência. Gramaturas menores queimam mais devagar e interferem menos no sabor; papéis de arroz deixam quase nenhuma cinza; o cânhamo tem estrutura mais firme e é mais fácil de manusear. O tamanho define a quantidade: 1 1/4 para uso individual, king size para compartilhar, rolls quando você quer liberdade total.",
+    "relacionados": [
+      "seda-arroz-canhamo-ou-celulose",
+      "isqueiro-ou-macarico",
+      "dichavador-3-ou-4-partes"
+    ],
+    "categorias": [
+      "sedas"
+    ]
   },
   {
     "slug": "dichavador-aluminio-ou-acrilico",
@@ -51,7 +59,15 @@
     "data": "2026-07-14",
     "categoria": "Comparativos",
     "imagem": "dichavador",
-    "conteudo": "O alumínio usinado oferece dentes mais precisos, vida útil longa e normalmente inclui peneira e coletor. O acrílico é leve e barato, ideal como segundo dichavador, mas os dentes desgastam com o tempo. Se você usa diariamente, o alumínio compensa."
+    "conteudo": "O alumínio usinado oferece dentes mais precisos, vida útil longa e normalmente inclui peneira e coletor. O acrílico é leve e barato, ideal como segundo dichavador, mas os dentes desgastam com o tempo. Se você usa diariamente, o alumínio compensa.",
+    "relacionados": [
+      "dichavador-3-ou-4-partes",
+      "seda-arroz-canhamo-ou-celulose"
+    ],
+    "categorias": [
+      "dichavadores",
+      "dichavadores/aluminio"
+    ]
   },
   {
     "slug": "limpeza-e-cuidados-com-vidro",
@@ -60,7 +76,14 @@
     "data": "2026-06-30",
     "categoria": "Manutenção",
     "imagem": "bong",
-    "conteudo": "Álcool isopropílico com sal grosso resolve a maior parte da sujeira: agite, deixe agir e enxágue bem com água morna. Evite choque térmico — nunca use água fervendo em uma peça gelada. Piteiras de vidro podem ir junto no mesmo processo."
+    "conteudo": "Álcool isopropílico com sal grosso resolve a maior parte da sujeira: agite, deixe agir e enxágue bem com água morna. Evite choque térmico — nunca use água fervendo em uma peça gelada. Piteiras de vidro podem ir junto no mesmo processo.",
+    "relacionados": [
+      "dichavador-3-ou-4-partes",
+      "isqueiro-ou-macarico"
+    ],
+    "categorias": [
+      "bong-pipes"
+    ]
   },
   {
     "slug": "tipos-de-tabaco",
@@ -98,6 +121,30 @@
         "pergunta": "Como destravar um dichavador?",
         "resposta": "Deixe uns 15 minutos no congelador. O resíduo da rosca endurece e a tampa solta. Depois faça uma limpeza completa com álcool isopropílico."
       }
+    ],
+    "capaAlt": "Ilustração do gnomo Boladinho comparando um dichavador de 4 partes aberto em camadas com um dichavador fechado",
+    "produtos": [
+      "dichavador-raw-aluminio-4-partes-56-mm",
+      "dichavador-sadhu-aluminio-5cm-com-4-partes",
+      "dichavador-bem-bolado-zinco-5cm-com-3-partes",
+      "dichavador-mascotte-logo-4-0cm-com-3-partes",
+      "dichavador-bem-bolado-policarbonato-4cm-com-3-partes"
+    ],
+    "relacionados": [
+      "dichavador-aluminio-ou-acrilico",
+      "seda-arroz-canhamo-ou-celulose",
+      "isqueiro-ou-macarico"
+    ],
+    "marcas": [
+      "raw-brazil",
+      "sadhu",
+      "bem-bolado",
+      "mascotte"
+    ],
+    "categorias": [
+      "dichavadores",
+      "dichavadores/aluminio",
+      "dichavadores/policarbonato"
     ]
   },
   {
@@ -127,6 +174,32 @@
         "pergunta": "Seda brown é feita de outro material?",
         "resposta": "Não. Brown quer dizer só que o papel não foi branqueado. Existem sedas brown de cânhamo, de arroz e de outras fibras."
       }
+    ],
+    "capaAlt": "Ilustração do gnomo Boladinho examinando com uma lupa três folhas de seda: branca, marrom e transparente",
+    "produtos": [
+      "seda-raw-organic-1-1-4-com-24-livretos",
+      "seda-ocb-organic-king-size-slim-com-32-folhas",
+      "seda-papelito-hemp-1-1-4-com-25-livretos",
+      "seda-bem-bolado-celulose-king-size-slim-com-32-folhas",
+      "seda-vidro-guru-pequena"
+    ],
+    "relacionados": [
+      "como-escolher-sua-seda",
+      "dichavador-3-ou-4-partes",
+      "isqueiro-ou-macarico"
+    ],
+    "marcas": [
+      "raw",
+      "ocb",
+      "papelitos",
+      "bem-bolado",
+      "guru"
+    ],
+    "categorias": [
+      "sedas",
+      "sedas/king-size",
+      "sedas/1-14",
+      "sedas/vidro"
     ]
   },
   {
@@ -156,6 +229,31 @@
         "pergunta": "Por que meu maçarico não acende?",
         "resposta": "As causas mais comuns são gás acabando, bico sujo ou ar dentro do reservatório depois de uma recarga. Esvazie, recarregue com gás refinado e espere alguns minutos antes de acender."
       }
+    ],
+    "capaAlt": "Ilustração do gnomo Boladinho segurando um isqueiro com chama amarela e um maçarico com chama azul",
+    "produtos": [
+      "isqueiro-clipper-maxi-palm-beach",
+      "macarico-zengaz-zt-70",
+      "macarico-volcano-m1",
+      "isqueiro-macarico-firestar-planet-recarregavel",
+      "gas-volcano-butano-destilado-9x-com-1-unidades"
+    ],
+    "relacionados": [
+      "seda-arroz-canhamo-ou-celulose",
+      "dichavador-3-ou-4-partes",
+      "como-escolher-sua-seda"
+    ],
+    "marcas": [
+      "clipper",
+      "zengaz",
+      "volcano",
+      "firestar"
+    ],
+    "categorias": [
+      "gas-isqueiro-macarico",
+      "gas-isqueiro-macarico/isqueiro/recarregavel",
+      "gas-isqueiro-macarico/isqueiro/isqueiro-macarico",
+      "gas-isqueiro-macarico/gas/gas-para-isqueiro"
     ]
   }
 ]

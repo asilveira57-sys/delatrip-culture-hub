@@ -25,6 +25,16 @@ export type Post = {
   seoDescricao?: string;
   /** FAQ do post; usado quando não há FAQ cadastrado no admin. */
   faq?: { pergunta: string; resposta: string }[];
+  /** Texto alternativo da capa (descreve a imagem, não repete o título). */
+  capaAlt?: string;
+  /** Slugs de produtos do catálogo citados no post (bloco "Produtos relacionados"). */
+  produtos?: string[];
+  /** Slugs de outros posts para "Conteúdos relacionados". */
+  relacionados?: string[];
+  /** Slugs de marcas citadas (bloco "Marcas neste post"). */
+  marcas?: string[];
+  /** Caminhos de categoria, ex.: "sedas" ou "sedas/king-size". */
+  categorias?: string[];
 };
 
 export const posts = [...(postsData as unknown as Post[])].sort((a, b) =>

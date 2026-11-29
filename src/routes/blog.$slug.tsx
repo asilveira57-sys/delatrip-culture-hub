@@ -17,6 +17,7 @@ import { faqLd } from "@/lib/faq-core";
 import { carregarFaq } from "@/lib/faq.functions";
 import { formatDate, posts } from "@/lib/editorial";
 import { autorPorNome } from "@/config/autores";
+import { TemasDoPost } from "@/components/TemasDoPost";
 import { dividirNoMarcador } from "@/lib/sanitize";
 
 
@@ -28,11 +29,33 @@ export const Route = createFileRoute("/blog/$slug")({
       carregarRelacionados({ data: { slug: params.slug } }),
     ]);
     if (!post) throw notFound();
-    // Posts fixos do repositório podem trazer o FAQ no próprio JSON.
-    const faqFinal = faq.length
-      ? faq
-      : (posts.find((p) => p.slug === params.slug)?.faq ?? []);
-    return { post, faq: faqFinal, relacionados };
+    // Posts fixos do repositório trazem FAQ, produtos, posts relacionados,
+    // marcas e categorias no próprio JSON. O que vier do admin tem prioridade.
+    const fixo = posts.find((p) => p.slug === params.slug);
+    const faqFinal = faq.length ? faq : (fixo?.faq ?? []);
+    const produtosFinal = relacionados.produtos.length
+      ? relacionados.produtos
+      : (fixo?.produtos ?? []).map((slug, i, lista) => ({ slug, score: lista.length - i }));
+    const postsFinal = relacionados.posts.length
+      ? relacionados.posts
+      : (fixo?.relacionados ?? [])
+          .map((slug) => posts.find((p) => p.slug === slug))
+          .filter((p): p is NonNullable<typeof p> => Boolean(p))
+          .map((p) => ({
+            slug: p.slug,
+            titulo: p.titulo,
+            resumo: p.resumo,
+            categoria: p.categoria,
+            data: p.data,
+            capaUrl: p.imagem.startsWith("/") ? p.imagem : `asset:${p.imagem}`,
+            capaAlt: p.capaAlt ?? p.titulo,
+          }));
+    return {
+      post,
+      faq: faqFinal,
+      relacionados: { produtos: produtosFinal, posts: postsFinal },
+      temas: { categorias: fixo?.categorias ?? [], marcas: fixo?.marcas ?? [] },
+    };
   },
   head: ({ params, loaderData }) => {
     const post = loaderData?.post ?? null;
@@ -109,7 +132,7 @@ export const Route = createFileRoute("/blog/$slug")({
 });
 
 function PostPage() {
-  const { post, faq, relacionados } = Route.useLoaderData();
+  const { post, faq, relacionados, temas } = Route.useLoaderData();
   const [antes, depois] = dividirNoMarcador(post?.conteudoHtml);
 
 
@@ -142,9 +165,11 @@ function PostPage() {
         <img
           src={resolverCapa(post.capaUrl)}
           alt={post.capaAlt ?? post.titulo}
-          loading="lazy"
-          width={1024}
-          height={1024}
+          // Capa é o maior elemento acima da dobra: carrega já (melhora o LCP).
+          loading="eager"
+          fetchPriority="high"
+          width={1376}
+          height={768}
           className="mt-8 aspect-[16/9] w-full rounded-lg border border-border bg-ink object-cover"
         />
         {post.resumo ? (
@@ -163,6 +188,12 @@ function PostPage() {
           </>
         ) : null}
 
+
+        <TemasDoPost
+          categorias={temas.categorias}
+          marcas={temas.marcas}
+          className="mt-12 border-t border-border pt-8"
+        />
 
         <FaqSecao itens={faq} className="mt-12 border-t border-border pt-8" />
 

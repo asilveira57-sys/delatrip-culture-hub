@@ -127,7 +127,7 @@ export function postsFallback(): PostPublico[] {
     conteudoHtml: markdownSimplesParaHtml(p.conteudo),
     // "/blog/arquivo.webp" = capa própria em public/; senão, chave de imagem local.
     capaUrl: p.imagem.startsWith("/") ? p.imagem : `asset:${p.imagem}`,
-    capaAlt: p.titulo,
+    capaAlt: p.capaAlt ?? p.titulo,
     categoria: p.categoria,
     autor: nomeDoAutor(p.autor) ?? "DeLaTrip",
     data: p.data,
