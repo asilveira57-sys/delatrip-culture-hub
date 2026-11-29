@@ -44,9 +44,9 @@
     "imagem": "sedas",
     "conteudo": "O papel muda completamente a experiência. Gramaturas menores queimam mais devagar e interferem menos no sabor; papéis de arroz deixam quase nenhuma cinza; o cânhamo tem estrutura mais firme e é mais fácil de manusear. O tamanho define a quantidade: 1 1/4 para uso individual, king size para compartilhar, rolls quando você quer liberdade total.",
     "relacionados": [
+      "historia-do-papel-de-seda",
       "seda-arroz-canhamo-ou-celulose",
-      "isqueiro-ou-macarico",
-      "dichavador-3-ou-4-partes"
+      "filtro-acetato-ou-carvao-ativado"
     ],
     "categorias": [
       "sedas"
@@ -62,7 +62,8 @@
     "conteudo": "O alumínio usinado oferece dentes mais precisos, vida útil longa e normalmente inclui peneira e coletor. O acrílico é leve e barato, ideal como segundo dichavador, mas os dentes desgastam com o tempo. Se você usa diariamente, o alumínio compensa.",
     "relacionados": [
       "dichavador-3-ou-4-partes",
-      "seda-arroz-canhamo-ou-celulose"
+      "dichavador-ou-tesoura",
+      "como-montar-case-de-bolso"
     ],
     "categorias": [
       "dichavadores",
@@ -547,6 +548,176 @@
       {
         "pergunta": "Qual bandeja dar de presente?",
         "resposta": "As estampadas da G-Rollz, RAW e Squadafum fazem sucesso, principalmente as edições especiais e colaborações."
+      }
+    ]
+  },
+  {
+    "slug": "como-montar-case-de-bolso",
+    "titulo": "Como montar um case de bolso completo",
+    "resumo": "O que levar (seda, piteiras, isqueiro, preparo e pote), onde guardar (lata, case, tubo, shoulder bag ou carteira) e três kits prontos do mínimo ao completo.",
+    "seoDescricao": "Como montar um case de bolso: o que levar, lata, case com divisórias, tubo, shoulder bag ou carteira, e três kits prontos do mínimo ao completo.",
+    "data": "2026-11-29",
+    "categoria": "Guias",
+    "autor": "boladinho",
+    "imagem": "/blog/como-montar-case-de-bolso.webp",
+    "capaAlt": "Ilustração do gnomo Boladinho mostrando um case roxo aberto com seda, isqueiro, dichavador e pote organizados",
+    "conteudo": "Um case de bolso bem montado leva cinco coisas: seda, piteiras, isqueiro, algo para preparar (dichavador pequeno ou tesoura com cuia) e um pote para guardar. O resto depende de quanto espaço você tem. Quem leva pouco resolve com uma lata ou um estojo pequeno. Quem leva o kit inteiro precisa de um case com divisórias ou de uma shoulder bag.\n\n## O que vai dentro\n\n- **Seda:** um livreto no tamanho que você usa. Se o case for pequeno, prefira seda com piteira no mesmo livreto, que economiza espaço.\n- **Piteiras:** um livreto de piteiras de papel ou uma piteira de vidro guardada num compartimento próprio, para não quebrar.\n- **Isqueiro:** um recarregável de tamanho médio. Se você fica muito ao ar livre, um maçarico de bolso.\n- **Preparo:** um dichavador de 40 mm, de 2 ou 3 partes, ou uma tesoura dobrável com cuia de silicone, que ocupa menos espaço.\n- **Pote:** um pote de silicone pequeno ou um tubo com tampa de rosca. Fecha bem e não quebra.\n\nSe sobrar espaço, um isqueiro reserva e alguns filtros fazem diferença no dia em que algo acaba.\n\n## Onde guardar\n\n### Lata estojo\n\nA opção mais barata e resistente. As latas da RAW, da Elements e da G-Rollz cabem sedas, piteiras e um isqueiro pequeno. Metal aguenta queda e amassa pouco.\n\n### Case com divisórias\n\nOs cases de tecido ou de material rígido, como os da Squadafum, Guru, Tonabe e Sadhu, têm compartimentos separados e zíper. Cabe o kit completo, inclusive dichavador e cuia, sem que nada bata em nada. Alguns modelos são feitos só para piteiras de vidro.\n\n### Tubo\n\nPara levar um enrolado pronto sem amassar, há tubos de plástico e de alumínio, como os da Mascotte, Squadafum, Papelito e RAW. Os de alumínio protegem mais; os de plástico são leves e baratos.\n\n### Shoulder bag e pochete\n\nPara quem leva o kit e mais coisas (celular, carteira, fone), uma shoulder bag com bolsos internos resolve tudo de uma vez. Tonabe, Sadhu e Puff têm modelos mini e grandes.\n\n### Carteira de cânhamo\n\nCarteiras dobráveis, como a da RAW, têm bolsos para seda, piteiras e tabaco e cabem no bolso da calça.\n\n## Três kits prontos\n\n- **Mínimo, para o bolso:** lata estojo com seda com piteira, um isqueiro pequeno e um pote de silicone.\n- **Dia a dia:** case médio com seda, livreto de piteiras, isqueiro recarregável, dichavador de 40 mm e pote.\n- **Completo, para viagem:** shoulder bag com tudo do kit anterior, mais piteira de vidro num case próprio, maçarico, filtros e isqueiro reserva.\n\n## Cuidados\n\nNão deixe o kit no carro ao sol: isqueiro e maçarico não podem ficar em lugar quente. Se levar piteira de vidro ou pipe, embrulhe num pano ou use compartimento acolchoado. E limpe o dichavador antes de guardar, para o resíduo não grudar nas outras peças.\n\nOs modelos de [cases](/catalogo/acessorios/cases), [latas](/catalogo/acessorios/lata-estojo) e [mocós](/catalogo/acessorios/moco) estão no catálogo. Para escolher o que vai dentro, veja os posts sobre [dichavador de 3 ou 4 partes](/blog/dichavador-3-ou-4-partes) e [isqueiro ou maçarico](/blog/isqueiro-ou-macarico).",
+    "produtos": [
+      "lata-raw-classic-estojo",
+      "case-squadafum-grande",
+      "case-guru-media",
+      "tubo-moco-squadafum-unidade",
+      "tubo-aluminio-raw",
+      "shoulder-bag-tonabe-bege-mini",
+      "carteira-raw-para-tabaco-feita-em-canhamo",
+      "pote-silicone-sadhu-11ml"
+    ],
+    "relacionados": [
+      "dichavador-3-ou-4-partes",
+      "isqueiro-ou-macarico",
+      "presentes-para-quem-fuma"
+    ],
+    "marcas": [
+      "raw",
+      "squadafum",
+      "guru",
+      "tonabe",
+      "sadhu",
+      "mascotte"
+    ],
+    "categorias": [
+      "acessorios/cases",
+      "acessorios/lata-estojo",
+      "acessorios/moco",
+      "acessorios/carteiras",
+      "acessorios/potes-reservatorio"
+    ],
+    "faq": [
+      {
+        "pergunta": "O que levar num case de bolso?",
+        "resposta": "Seda, piteiras, isqueiro, algo para preparar (dichavador pequeno ou tesoura com cuia) e um pote para guardar. Se sobrar espaço, um isqueiro reserva e alguns filtros."
+      },
+      {
+        "pergunta": "Qual o melhor estojo para levar acessórios?",
+        "resposta": "Para pouca coisa, uma lata estojo, que é barata e resistente. Para o kit completo, um case com divisórias e zíper. Para levar tudo e mais objetos pessoais, uma shoulder bag."
+      },
+      {
+        "pergunta": "Como levar piteira de vidro sem quebrar?",
+        "resposta": "Num compartimento acolchoado ou num case próprio para piteiras. Nunca solta na bolsa."
+      },
+      {
+        "pergunta": "Posso deixar o case no carro?",
+        "resposta": "Evite, principalmente ao sol. Isqueiros e maçaricos não podem ficar em lugar quente."
+      }
+    ]
+  },
+  {
+    "slug": "dichavador-ou-tesoura",
+    "titulo": "Dichavador ou tesoura: qual usar no preparo",
+    "resumo": "O dichavador é rápido e uniforme; a tesoura com cuia é barata, compacta e dá controle do corte. Veja as diferenças e quando cada um faz sentido.",
+    "seoDescricao": "Dichavador ou tesoura? Compare uniformidade, tempo, controle do corte, espaço, preço e limpeza, e veja quando vale ter os dois no kit.",
+    "data": "2026-11-29",
+    "categoria": "Comparativos",
+    "autor": "boladinho",
+    "imagem": "/blog/dichavador-ou-tesoura.webp",
+    "capaAlt": "Ilustração do gnomo Boladinho comparando uma tesoura dobrável e um dichavador metálico, com uma cuia laranja aos pés",
+    "conteudo": "O dichavador tritura de forma uniforme, rápida e sem você encostar no material. A tesoura é mais barata, ocupa menos espaço e deixa você controlar o tamanho do corte, mas leva mais tempo e o resultado sai irregular. Para uso diário, o dichavador compensa. Para uso de vez em quando, viagem ou como reserva, a tesoura com uma cuia resolve.\n\n## Como cada um funciona\n\nO dichavador tem duas partes com dentes que se encaixam. Você gira a tampa e os dentes cortam o material em pedaços parecidos. Nos modelos de 3 e 4 partes, o material triturado cai numa câmara separada.\n\nA tesoura de tabacaria é pequena, com lâminas curtas, e quase sempre é usada dentro de uma cuia, um copinho de silicone ou metal onde você corta sem espalhar nada. Algumas são dobráveis e têm ponta arredondada.\n\n## Diferenças na prática\n\n- **Uniformidade:** o dichavador deixa tudo do mesmo tamanho, o que ajuda a queima ficar regular. Com tesoura, o corte varia.\n- **Tempo:** o dichavador leva alguns segundos. A tesoura, alguns minutos.\n- **Controle:** a tesoura deixa você escolher se quer mais fino ou mais grosso. No dichavador, o resultado depende do modelo.\n- **Contato com as mãos:** no dichavador, quase nenhum. Na tesoura, você segura o material para cortar.\n- **Espaço:** uma tesoura dobrável com cuia ocupa menos que um dichavador.\n- **Preço:** tesouras e cuias custam pouco. Dichavadores de acrílico também, mas os de alumínio custam mais.\n- **Limpeza:** a tesoura limpa com um pano e álcool. O dichavador precisa ser desmontado de tempos em tempos.\n\n## Quando escolher cada um\n\nO dichavador é a escolha para quem usa todo dia e quer praticidade. Se você ainda não tem, um de alumínio de 3 partes é o melhor custo-benefício; o post [dichavador de 3 ou 4 partes](/blog/dichavador-3-ou-4-partes) ajuda a decidir o modelo.\n\nA tesoura com cuia vale para quem usa pouco, quer um kit compacto para viagem ou quer uma reserva para quando o dichavador ficar em casa. Muita gente tem os dois.\n\n## O que olhar numa tesoura\n\nLâmina de aço inox não enferruja e corta por mais tempo. Modelos dobráveis protegem a lâmina dentro do case. Ponta arredondada evita furar o bolso ou o tecido do case. Há kits que já vêm com tesoura e cuia de silicone juntos, como os da Sadhu.\n\n## Como limpar a tesoura\n\nPasse um pano com álcool nas lâminas depois do uso. Se acumular resíduo, deixe as lâminas uns minutos em álcool isopropílico e esfregue com uma escova pequena. Seque bem antes de guardar.\n\nVeja as [tesouras](/catalogo/acessorios/tesoura), as [cuias](/catalogo/acessorios/cuia) e os [dichavadores](/catalogo/dichavadores) no catálogo.",
+    "produtos": [
+      "tesoura-abduzido-aco-inox-flex-curve",
+      "tesoura-abduzido-plastico-dobravel-ponta-arredondada",
+      "kit-tesoura-sadhu-metal-cuia-silicone-sadhu-unidade",
+      "cuia-silicone-abduzido-sunset",
+      "dichavador-bem-bolado-policarbonato-4cm-com-3-partes",
+      "dichavador-sadhu-aluminio-5cm-com-4-partes"
+    ],
+    "relacionados": [
+      "dichavador-3-ou-4-partes",
+      "dichavador-aluminio-ou-acrilico",
+      "como-montar-case-de-bolso"
+    ],
+    "marcas": [
+      "abduzido",
+      "sadhu",
+      "bem-bolado"
+    ],
+    "categorias": [
+      "acessorios/tesoura",
+      "acessorios/cuia",
+      "dichavadores"
+    ],
+    "faq": [
+      {
+        "pergunta": "Qual é melhor, dichavador ou tesoura?",
+        "resposta": "Para uso diário, o dichavador: é mais rápido e deixa tudo do mesmo tamanho. A tesoura com cuia é melhor para quem usa pouco, para viagem ou como reserva."
+      },
+      {
+        "pergunta": "Para que serve a cuia?",
+        "resposta": "É um recipiente pequeno, geralmente de silicone, onde você corta com a tesoura sem espalhar o material."
+      },
+      {
+        "pergunta": "Qual tesoura comprar?",
+        "resposta": "Prefira lâmina de aço inox, modelo dobrável e ponta arredondada, que não fura o bolso nem o case."
+      },
+      {
+        "pergunta": "Como limpar a tesoura?",
+        "resposta": "Passe um pano com álcool nas lâminas depois do uso. Se acumular resíduo, deixe uns minutos em álcool isopropílico, esfregue com uma escova pequena e seque bem."
+      }
+    ]
+  },
+  {
+    "slug": "historia-do-papel-de-seda",
+    "titulo": "A história do papel de seda: de Alcoy às marcas de hoje",
+    "resumo": "Do papel inventado na China ao primeiro papel de cigarro em Alcoy, em 1764, e às marcas que nasceram dessa história, como Smoking, Zig-Zag, OCB, Mascotte e RAW.",
+    "seoDescricao": "A história do papel de seda: a origem do papel, Alcoy em 1764, o livreto intercalado de 1894 e as histórias de Smoking, Zig-Zag, OCB, Mascotte e RAW.",
+    "data": "2026-11-29",
+    "categoria": "Cultura",
+    "autor": "boladinho",
+    "imagem": "/blog/historia-do-papel-de-seda.webp",
+    "capaAlt": "Ilustração do gnomo Boladinho lendo um livro antigo, cercado por livretos de papel de enrolar com capas vintage",
+    "conteudo": "O papel para enrolar nasceu na Espanha. A primeira produção de papel de cigarro de que se tem registro foi em Alcoy, na região de Valência, em 1764, e a cidade continua sendo um dos centros do setor até hoje. O livreto como conhecemos apareceu logo depois, e no fim do século 19 os fabricantes franceses criaram o sistema de folhas intercaladas, em que puxar uma folha já deixa a próxima pronta. As marcas que dominam as prateleiras hoje, como Smoking, OCB, Zig-Zag, Mascotte e RAW, vêm dessa história.\n\n## Antes da seda: a invenção do papel\n\nO papel foi desenvolvido na China. A tradição atribui a Cai Lun, funcionário da corte imperial, a padronização da técnica por volta do ano 105 d.C., usando fibras vegetais como amoreira, cânhamo e trapos. A técnica chegou ao mundo árabe e, pela Espanha muçulmana, à Europa. Alcoy, fundada na época moura, herdou essa tradição de moinhos de papel movidos a água.\n\nPor séculos, o papel fino serviu para livros, cartas e embalagens. A ideia de enrolar tabaco em papel veio dos soldados e trabalhadores que precisavam de algo mais barato que o charuto e mais prático que o cachimbo.\n\n## Alcoy, o berço do papel de cigarro\n\nEm 1764, Alcoy já produzia papel de cigarro. Marcas tradicionais como Pay-Pay e Bambú datam sua origem nessa época e nessa cidade. Segundo a história contada pelos fabricantes de lá, o livreto com folhas já cortadas surgiu pouco depois, em 1765.\n\nO cigarro de papel se popularizou de verdade na segunda metade do século 19, quando passou a ocupar o lugar do charuto e da cigarrilha, que eram mais caros. Foi aí que a seda deixou de ser um produto regional e virou indústria.\n\n## A era das grandes marcas\n\n- **Smoking (Espanha):** a família Miquel já fazia papel à mão em 1725. Os irmãos Miquel y Costas começaram a fabricar papel de cigarro em 1868, e a marca Smoking foi lançada em 1924. A mesma empresa fabrica até hoje outras marcas conhecidas.\n- **Zig-Zag (França):** os irmãos Braunstein patentearam em 1894 o livreto de folhas intercaladas, que deu nome à marca. Em 1900, ganharam medalha de ouro na Exposição Universal de Paris.\n- **OCB (França):** a família Bolloré abriu um moinho de papel às margens do rio Odet em 1822, inaugurou a fábrica de Cascadec em 1893 e lançou a marca OCB em 1918. O nome junta Odet, Cascadec e Bolloré.\n- **Mascotte e Gizeh:** hoje pertencem ao mesmo grupo holandês, um dos maiores fabricantes de acessórios para fumantes do mundo.\n\n## A virada natural\n\nDurante a maior parte do século 20, a seda era branca, de polpa de madeira, e o foco era custo. A partir dos anos 1990 e 2000, as marcas passaram a apostar em papéis mais finos, não branqueados e feitos de outras fibras.\n\nA RAW, criada pelo americano Josh Kesselman e produzida em Alcoy, ajudou a popularizar a seda marrom não branqueada. Vieram também as sedas de cânhamo, de arroz e as transparentes de celulose, os cones prontos e os blunts. No Brasil, marcas como Bem Bolado, Papelito e aLeda criaram linhas próprias e passaram a disputar espaço com as europeias.\n\n## O que essa história explica\n\nMuita coisa que parece detalhe hoje tem origem nessa trajetória: o livreto que entrega uma folha de cada vez é o sistema intercalado do século 19; a marca d'água em algumas sedas vem da tradição dos moinhos de papel; e a disputa entre papel branco e não branqueado é o capítulo mais recente.\n\nPara escolher entre os materiais de hoje, veja [seda de arroz, cânhamo ou celulose](/blog/seda-arroz-canhamo-ou-celulose). As marcas citadas estão nas páginas de [Smoking](/smoking), [OCB](/ocb), [Mascotte](/mascotte), [Gizeh](/gizeh) e [RAW](/raw), e todos os modelos na [categoria de sedas](/catalogo/sedas).",
+    "produtos": [
+      "seda-smoking-deluxe-king-size-com-33-folhas",
+      "seda-ocb-premium-1-1-4-com-50-folhas",
+      "seda-mascotte-original-king-size-slim-com-34-folhas",
+      "seda-gizeh-fine-1-14-com-50-folhas",
+      "seda-raw-classic-king-size-slim-com-32-folhas",
+      "seda-papelito-brown-king-size-com-36-folhas"
+    ],
+    "relacionados": [
+      "seda-arroz-canhamo-ou-celulose",
+      "como-escolher-sua-seda",
+      "filtro-acetato-ou-carvao-ativado"
+    ],
+    "marcas": [
+      "smoking",
+      "ocb",
+      "mascotte",
+      "gizeh",
+      "raw",
+      "papelito",
+      "bem-bolado"
+    ],
+    "categorias": [
+      "sedas",
+      "sedas/king-size",
+      "sedas/1-14"
+    ],
+    "faq": [
+      {
+        "pergunta": "Onde surgiu o papel de seda para cigarro?",
+        "resposta": "Em Alcoy, na Espanha. A primeira produção registrada de papel de cigarro foi lá, em 1764."
+      },
+      {
+        "pergunta": "Qual a marca de seda mais antiga?",
+        "resposta": "Entre as que ainda existem, marcas de Alcoy como Pay-Pay e Bambú datam sua origem de 1764. A família por trás da Smoking fazia papel desde 1725, e a marca Smoking foi lançada em 1924."
+      },
+      {
+        "pergunta": "Por que a Zig-Zag tem esse nome?",
+        "resposta": "Por causa do sistema de folhas intercaladas, patenteado pelos irmãos Braunstein em 1894: ao puxar uma folha, a seguinte já fica pronta."
+      },
+      {
+        "pergunta": "O que significa OCB?",
+        "resposta": "Odet, Cascadec e Bolloré: o rio onde ficava o primeiro moinho, a fábrica de Cascadec e a família fundadora. A marca foi lançada em 1918."
       }
     ]
   }
