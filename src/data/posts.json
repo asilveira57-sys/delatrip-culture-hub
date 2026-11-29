@@ -78,11 +78,13 @@
     "imagem": "bong",
     "conteudo": "Álcool isopropílico com sal grosso resolve a maior parte da sujeira: agite, deixe agir e enxágue bem com água morna. Evite choque térmico — nunca use água fervendo em uma peça gelada. Piteiras de vidro podem ir junto no mesmo processo.",
     "relacionados": [
-      "dichavador-3-ou-4-partes",
-      "isqueiro-ou-macarico"
+      "guia-de-bongs",
+      "piteira-vidro-papel-ou-madeira",
+      "filtro-acetato-ou-carvao-ativado"
     ],
     "categorias": [
-      "bong-pipes"
+      "bong-pipes",
+      "piteirasfiltros/piteiras/vidro"
     ]
   },
   {
@@ -335,9 +337,9 @@
       "piteira-vidro-hippie-bong-x-delatrip-redonda-transparente"
     ],
     "relacionados": [
+      "piteira-vidro-papel-ou-madeira",
       "seda-arroz-canhamo-ou-celulose",
-      "limpeza-e-cuidados-com-vidro",
-      "isqueiro-ou-macarico"
+      "limpeza-e-cuidados-com-vidro"
     ],
     "marcas": [
       "ocb",
@@ -368,6 +370,183 @@
       {
         "pergunta": "Piteira de papel filtra?",
         "resposta": "Não. A piteira de papel só dá estrutura à ponta e impede que o material vá para a boca. Para reter resíduos, é preciso usar filtro."
+      }
+    ]
+  },
+  {
+    "slug": "piteira-vidro-papel-ou-madeira",
+    "titulo": "Piteira de vidro, de papel ou de madeira: qual escolher",
+    "resumo": "Papel é barato e prático, vidro é reutilizável e neutro no sabor, madeira é peça de acabamento. Veja as diferenças, os tipos de piteira de papel e como limpar a de vidro.",
+    "seoDescricao": "Piteira de vidro, papel ou madeira? Compare preço, sabor, transporte e limpeza, conheça piteiras longas e perfuradas e saiba quando usar filtro.",
+    "data": "2026-11-29",
+    "categoria": "Guias",
+    "autor": "boladinho",
+    "imagem": "/blog/piteira-vidro-papel-ou-madeira.webp",
+    "capaAlt": "Ilustração do gnomo Boladinho segurando uma piteira de vidro em uma mão e um livreto de piteiras de papel na outra",
+    "conteudo": "A piteira de papel é a mais barata e prática: vem em livretos, você dobra na hora e joga fora depois. A de vidro é reutilizável, não altera o sabor e dura anos se for limpa com frequência. A de madeira é uma peça de acabamento, durável e com toque mais quente. Nenhuma das três filtra a fumaça. Elas dão firmeza à ponta e mantêm o material longe da boca; se a ideia é reter resíduos, o que resolve é o filtro.\n\n## Piteira de papel\n\nÉ a piteira que vem em livretos de 30 a 50 folhas, as chamadas tips. Você enrola a tira de cartão em espiral ou em zigue-zague e encaixa na ponta da seda. Custa pouco por unidade e cabe em qualquer bolso.\n\nAlgumas diferenças entre os modelos:\n\n- **Perfurada ou lisa:** a perfurada já vem com marcações que facilitam a dobra. A lisa deixa você escolher a espessura.\n- **Tradicional, longa ou extra longa:** quanto mais comprida, mais espaço entre a brasa e a boca e mais firme fica a ponta. A APiteira, marca brasileira, tem as três versões.\n- **Branca, não branqueada ou biodegradável:** muda o visual e o material do cartão. A Papelito tem uma linha biodegradável.\n\n## Piteira de vidro\n\nÉ um tubo curto de vidro em que a seda se encaixa. Dura muito, não absorve cheiro e não interfere no sabor.\n\nO ponto fraco é a fragilidade. Guarde num case ou numa caixinha, nunca solta na bolsa. Há modelos simples, retos ou com bocal, e peças de coleção, como as colaborações da Hippie Bong com outras marcas.\n\n## Piteira de madeira\n\nSão peças maiores e mais trabalhadas, como as da linha RAW. Algumas acomodam mais de um enrolado ao mesmo tempo. Funcionam bem para quem quer um acessório de mesa ou de presente. Pedem cuidado com umidade e não devem ir de molho em álcool, como as de vidro.\n\n## Comparação rápida\n\n- **Preço por uso:** papel é o mais barato no dia a dia. Vidro e madeira custam mais no começo, mas não acabam.\n- **Sabor:** vidro é o mais neutro. Papel e madeira quase não interferem.\n- **Transporte:** papel é o mais fácil de levar. Vidro precisa de case.\n- **Limpeza:** papel não precisa. Vidro exige limpeza frequente. Madeira, só pano seco.\n- **Para quem:** papel para o dia a dia; vidro para quem usa sempre em casa; madeira para quem gosta de peça de acabamento.\n\n## Como limpar a piteira de vidro\n\nDeixe de molho em álcool isopropílico por alguns minutos, passe um limpador de cachimbo ou uma escova fina por dentro e enxágue com água morna. Seque bem antes de usar de novo. Existem limpadores prontos para isso, em frasco, e os limpadores de algodão da RAW chegam onde a escova não entra. O passo a passo para outras peças de vidro está em [limpeza e cuidados com peças de vidro](/blog/limpeza-e-cuidados-com-vidro).\n\n## E o filtro?\n\nSe você quer reter parte dos resíduos da fumaça, a piteira não basta. Aí entra o filtro de acetato ou o de carvão ativado, que são assunto do post [filtro de acetato ou de carvão ativado](/blog/filtro-acetato-ou-carvao-ativado). Veja os modelos de papel, vidro e madeira na [categoria de piteiras e filtros](/catalogo/piteirasfiltros).",
+    "produtos": [
+      "piteira-papel-apiteira-classica-tradicional-com-50-folhas",
+      "piteira-papel-apiteira-classica-extra-longa-com-50-folhas",
+      "piteira-papel-papelito-biodegradaveis-slim-com-36-folhas",
+      "piteira-vidro-hippie-bong-x-delatrip-com-bucal-transparente",
+      "piteira-vidro-collab-hippie-bong-squadafum-lollipop",
+      "piteira-raw-double-barrel",
+      "limpador-piteira-hippie-bong-300ml",
+      "limpador-piteira-pipe-cleaners-soft-raw"
+    ],
+    "relacionados": [
+      "filtro-acetato-ou-carvao-ativado",
+      "limpeza-e-cuidados-com-vidro",
+      "seda-arroz-canhamo-ou-celulose"
+    ],
+    "marcas": [
+      "a-piteira",
+      "papelito",
+      "hippie-bong",
+      "raw"
+    ],
+    "categorias": [
+      "piteirasfiltros",
+      "piteirasfiltros/piteiras/papel",
+      "piteirasfiltros/piteiras/vidro",
+      "piteirasfiltros/piteiras/madeira",
+      "piteirasfiltros/acessorios/limpador-de-piteira"
+    ],
+    "faq": [
+      {
+        "pergunta": "Piteira de papel ou de vidro: qual é melhor?",
+        "resposta": "Depende do uso. A de papel é barata, descartável e fácil de levar. A de vidro é reutilizável, não altera o sabor e compensa para quem usa sempre, mas precisa de limpeza e de cuidado no transporte."
+      },
+      {
+        "pergunta": "Piteira filtra a fumaça?",
+        "resposta": "Não. A piteira, seja de papel, vidro ou madeira, só dá firmeza à ponta e mantém o material longe da boca. Para reter resíduos é preciso usar filtro de acetato ou de carvão ativado."
+      },
+      {
+        "pergunta": "Para que serve a piteira longa?",
+        "resposta": "Ela aumenta a distância entre a brasa e a boca e deixa a ponta mais firme. É uma questão de conforto e de preferência."
+      },
+      {
+        "pergunta": "Como limpar piteira de vidro?",
+        "resposta": "Deixe de molho em álcool isopropílico por alguns minutos, passe um limpador fino por dentro, enxágue com água morna e seque bem antes de usar."
+      }
+    ]
+  },
+  {
+    "slug": "guia-de-bongs",
+    "titulo": "Guia de bongs: materiais, formatos, peças e como escolher",
+    "resumo": "Vidro, silicone ou acrílico; base larga, tubo reto ou mini; percolador, ice catcher e juntas de 14 ou 18 mm. O que olhar antes de comprar o primeiro bong.",
+    "seoDescricao": "Como escolher um bong: vidro borossilicato, silicone ou acrílico, formatos, percolador, ice catcher, junta de 14 ou 18 mm, faixas de preço e limpeza.",
+    "data": "2026-11-29",
+    "categoria": "Guias",
+    "autor": "boladinho",
+    "imagem": "/blog/guia-de-bongs.webp",
+    "capaAlt": "Ilustração do gnomo Boladinho apontando com seu cajado para um bong de vidro de base larga com percolador",
+    "conteudo": "Para escolher um bong, defina três coisas: o material (vidro, silicone ou acrílico), o tamanho (de mesa ou de viagem) e os recursos de filtragem (percolador e ice catcher). Para a maioria das pessoas, um bong de vidro borossilicato de tamanho médio, com junta de 14 mm, é o melhor ponto de partida. Quem viaja muito ou tem medo de quebrar vai de silicone. Quem quer gastar pouco para experimentar pode começar no acrílico.\n\n## Como o bong funciona\n\nA fumaça sai do bowl, onde fica o material, desce por um tubo chamado downstem e passa pela água antes de subir pelo tubo principal. A água esfria a fumaça e segura parte das partículas. Por isso a tragada fica mais fria e mais suave que a de um pipe seco. Não deixa de ser fumaça, e a água não torna o uso seguro.\n\n## Vidro, silicone ou acrílico\n\n- **Vidro borossilicato:** o mesmo vidro de laboratório. Aguenta calor, não altera o sabor e é fácil de limpar. Quanto mais grossa a parede, mais resistente. O ponto fraco é a queda.\n- **Silicone:** praticamente inquebrável, dobra e muitas vezes desmonta para limpar. Bom para viagem e para quem já quebrou um bong de vidro. Prefira silicone de grau alimentício.\n- **Acrílico:** leve e barato, bom para experimentar. Risca com o tempo e pode segurar cheiro, então costuma ser substituído depois.\n\n## Formatos\n\n- **Base larga (beaker):** a base em forma de béquer é estável e comporta mais água. É o formato mais comum.\n- **Tubo reto:** a fumaça faz um caminho direto e a limpeza é mais simples.\n- **Mini bong:** cabe na mão, usa pouca água e é o mais fácil de guardar. Bom para quem usa pouco ou mora com pouco espaço.\n\n## As peças que fazem diferença\n\n- **Bowl:** a peça onde vai o material. É removível e se troca separado.\n- **Downstem:** o tubo que leva a fumaça para dentro da água. Alguns têm vários braços, que dividem a fumaça em mais bolhas.\n- **Percolador:** uma peça interna de vidro que quebra a fumaça em bolhas menores. Mais filtragem, tragada mais suave, limpeza um pouco mais trabalhosa.\n- **Ice catcher:** pinos no tubo que seguram cubos de gelo para esfriar ainda mais a fumaça.\n- **Junta:** a conexão do bowl e do downstem com o bong. Quase sempre tem 14 mm ou 18 mm. Confira antes de comprar peça de reposição; existem adaptadores entre as duas medidas.\n\n## Quanto gastar\n\nMini bongs de acrílico e de vidro simples ficam nas faixas mais baixas de preço. Bongs de vidro médios, de marcas como Sadhu e Abduzido, estão no meio. Peças com percolador, vidro grosso e marcas como Squadafum e Hard Glass ficam no topo. Para o primeiro bong, vale mais um vidro simples e bem feito do que um modelo cheio de recursos.\n\n## Cuidados no dia a dia\n\nTroque a água a cada uso: água parada fica com cheiro e acumula resíduo. Uma vez por semana, faça a limpeza completa com álcool isopropílico e sal grosso, agitando com as aberturas tampadas. O passo a passo está em [limpeza e cuidados com peças de vidro](/blog/limpeza-e-cuidados-com-vidro). Para transportar, use a embalagem original ou uma bolsa acolchoada.\n\nVeja os modelos de vidro, silicone e acrílico, e as peças de reposição, na [categoria de bongs e pipes](/catalogo/bong-pipes).",
+    "produtos": [
+      "micro-bong-sadhu-vidro",
+      "bong-vidro-abduzido-square-yg734",
+      "bong-vidro-sadhu-colecao-viagem",
+      "bong-squadafum-ice-glass-percolator-8008",
+      "bong-silicone-slow-burning-supreme-com-slick",
+      "bong-acrilico-toka-hauu-fd13-mini",
+      "bowl-vidro-abduzido-classic",
+      "downstem-hard-glass-com-5-bracos"
+    ],
+    "relacionados": [
+      "limpeza-e-cuidados-com-vidro",
+      "piteira-vidro-papel-ou-madeira",
+      "presentes-para-quem-fuma"
+    ],
+    "marcas": [
+      "sadhu",
+      "abduzido",
+      "squadafum",
+      "slow-burning",
+      "hardglass",
+      "toka-hauu"
+    ],
+    "categorias": [
+      "bong-pipes",
+      "bong-pipes/bongs/vidro",
+      "bong-pipes/bongs/silicone",
+      "bong-pipes/bongs/acrilico",
+      "bong-pipes/acessorios-para-bong"
+    ],
+    "faq": [
+      {
+        "pergunta": "Qual o melhor material de bong para iniciante?",
+        "resposta": "Vidro borossilicato de tamanho médio. É fácil de limpar, não altera o sabor e dura muito. Se houver risco de queda ou a ideia for viajar, o de silicone é a alternativa."
+      },
+      {
+        "pergunta": "Para que serve o percolador?",
+        "resposta": "É uma peça interna de vidro que divide a fumaça em bolhas menores ao passar pela água. A filtragem aumenta e a tragada fica mais suave."
+      },
+      {
+        "pergunta": "Qual a medida da junta do bong?",
+        "resposta": "Quase sempre 14 mm ou 18 mm. Meça o diâmetro interno da boca onde o bowl encaixa. Para trocar peças entre medidas diferentes, existem adaptadores."
+      },
+      {
+        "pergunta": "De quanto em quanto tempo limpar o bong?",
+        "resposta": "Troque a água a cada uso e faça a limpeza completa, com álcool isopropílico e sal grosso, pelo menos uma vez por semana."
+      }
+    ]
+  },
+  {
+    "slug": "bandeja-para-enrolar",
+    "titulo": "Bandeja para enrolar: tamanhos, materiais e qual escolher",
+    "resumo": "Mini, pequena ou grande; metal, madeira ou bambu; RAW, G-Rollz, Squadafum, Mascotte ou Gorilla. Como escolher a bandeja certa para o seu uso.",
+    "seoDescricao": "Como escolher bandeja para enrolar: tamanhos, metal, madeira ou bambu, diferenças entre RAW, G-Rollz, Squadafum, Mascotte e Gorilla e como limpar.",
+    "data": "2026-11-29",
+    "categoria": "Guias",
+    "autor": "boladinho",
+    "imagem": "/blog/bandeja-para-enrolar.webp",
+    "capaAlt": "Ilustração do gnomo Boladinho segurando uma bandeja de metal estampada em roxo e laranja com uma seda e um dichavador",
+    "conteudo": "A bandeja é onde você prepara tudo sem espalhar nada pela mesa. Para escolher, pense em onde vai usar e quanto quer gastar. Uma bandeja pequena de metal resolve o dia a dia e cabe na mochila. A grande fica melhor em casa. As de madeira e bambu são peças de mesa, mais caras e mais robustas. E se a ideia é presente, as estampas de marcas como RAW, G-Rollz e Squadafum fazem boa parte do trabalho.\n\n## Tamanhos\n\n- **Mini e pequena:** cabem na mochila e têm espaço para preparar um enrolado por vez. As mais vendidas.\n- **Média:** espaço para seda, dichavador e piteiras ao mesmo tempo, sem ocupar a mesa toda.\n- **Grande:** para preparar com calma ou para mais de uma pessoa. Fica em casa.\n\nCada marca usa as próprias medidas para mini, pequena e grande, então compare as dimensões do produto antes de comprar se for colocar numa gaveta ou case.\n\n## Materiais\n\n- **Metal:** leve, resistente e fácil de limpar com um pano. É a maioria das bandejas estampadas.\n- **Madeira e bambu:** visual natural e peso maior, que deixa a bandeja firme na mesa. Limpe só com pano seco ou levemente úmido.\n- **Plástico e acrílico:** baratos e inquebráveis. Riscam com o tempo.\n\n## As marcas e o que cada uma tem de diferente\n\n- **RAW:** a linha mais completa, de mini a grande, em metal com estampas da marca, e peças de madeira e bambu como a linha Backflip.\n- **G-Rollz:** estampas de artistas e colaborações com personagens e marcas, como a linha com Cheech & Chong. Muito procurada para coleção.\n- **Squadafum:** marca brasileira com as artes Buds, Flowers e Smoke, em dois tamanhos.\n- **Mascotte:** estampas mais discretas e cores sólidas, em tamanho pequeno.\n- **Gorilla:** visual chamativo e preço de entrada entre as bandejas de marca.\n\n## Recursos extras\n\nAlgumas bandejas têm bordas mais altas, que seguram melhor o material, ou um canto arredondado que funciona como canaleta na hora de passar o conteúdo para a seda. Tampas magnéticas, vendidas à parte para alguns modelos, transformam a bandeja num estojo que pode ir na bolsa sem derramar.\n\n## Como limpar\n\nMetal: pano úmido com um pouco de álcool e seque logo em seguida. Evite esponja abrasiva, que tira a estampa. Madeira e bambu: pano seco, nunca de molho. Uma escova pequena tira o resíduo das bordas.\n\n## Qual escolher\n\n- Primeira bandeja: **pequena de metal**.\n- Leva para todo lado: **mini de metal**.\n- Prepara com calma em casa: **grande de metal** ou **madeira**.\n- Presente ou coleção: **estampas da G-Rollz, RAW ou Squadafum**.\n\nO post [presentes para quem fuma](/blog/presentes-para-quem-fuma) tem mais ideias de kit com bandeja. Veja todos os modelos na [categoria de bandejas](/catalogo/bandejas).",
+    "produtos": [
+      "bandeja-raw-classica-mini",
+      "bandeja-raw-camo-pequena",
+      "bandeja-metal-squadafum-flowers-pequena",
+      "bandeja-metal-squadafum-buds-grande",
+      "bandeja-mascotte-metal-pequena-optical",
+      "bandeja-g-rollz-x-cheech-chongtrippy-metal-pequena",
+      "bandeja-gorilla-metal",
+      "bandeja-raw-backflip-bamboo-rolling-tray-listrada"
+    ],
+    "relacionados": [
+      "presentes-para-quem-fuma",
+      "dichavador-3-ou-4-partes",
+      "seda-arroz-canhamo-ou-celulose"
+    ],
+    "marcas": [
+      "raw",
+      "g-rollz",
+      "squadafum",
+      "mascotte",
+      "gorilla"
+    ],
+    "categorias": [
+      "bandejas",
+      "bandejas/metal",
+      "bandejas/madeira",
+      "bandejas/bamboo",
+      "bandejas/tampa-de-bandeja"
+    ],
+    "faq": [
+      {
+        "pergunta": "Qual o melhor tamanho de bandeja para enrolar?",
+        "resposta": "A pequena atende a maioria das pessoas e cabe na mochila. A grande é melhor para preparar com calma em casa. Compare as medidas do produto, porque cada marca usa as próprias."
+      },
+      {
+        "pergunta": "Bandeja de metal ou de madeira?",
+        "resposta": "Metal é leve, barato e fácil de limpar, e é onde estão as estampas. Madeira e bambu são mais pesados e firmes na mesa, com acabamento de peça de decoração."
+      },
+      {
+        "pergunta": "Como limpar bandeja de metal sem estragar a estampa?",
+        "resposta": "Use pano úmido com um pouco de álcool e seque em seguida. Evite esponja abrasiva."
+      },
+      {
+        "pergunta": "Qual bandeja dar de presente?",
+        "resposta": "As estampadas da G-Rollz, RAW e Squadafum fazem sucesso, principalmente as edições especiais e colaborações."
       }
     ]
   }
