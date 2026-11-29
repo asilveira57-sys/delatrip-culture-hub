@@ -53,7 +53,7 @@ function markdownEmLinha(texto: string) {
 /**
  * Converte o markdown simples dos posts fixos (src/data/posts.json) em HTML.
  * Blocos separados por linha em branco: "## " vira H2, "### " vira H3,
- * linhas começando com "- " viram lista e o resto vira parágrafo.
+ * linhas começando com "- " viram lista, "1. " vira lista numerada e o resto vira parágrafo.
  * Aceita **negrito** e [links](/caminho) dentro do texto.
  */
 export function markdownSimplesParaHtml(texto: string) {
@@ -67,6 +67,9 @@ export function markdownSimplesParaHtml(texto: string) {
       const linhas = bloco.split("\n").map((l) => l.trim());
       if (linhas.every((l) => l.startsWith("- "))) {
         return `<ul>${linhas.map((l) => `<li>${markdownEmLinha(l.slice(2))}</li>`).join("")}</ul>`;
+      }
+      if (linhas.every((l) => /^\d+\.\s/.test(l))) {
+        return `<ol>${linhas.map((l) => `<li>${markdownEmLinha(l.replace(/^\d+\.\s/, ""))}</li>`).join("")}</ol>`;
       }
       return `<p>${markdownEmLinha(linhas.join(" "))}</p>`;
     })
