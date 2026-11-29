@@ -8,7 +8,9 @@ import { ProductCard } from "@/components/ProductCard";
 import { FilterButton, SortSelect } from "@/components/CatalogFilters";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
-import { getBrandPageContent } from "@/config/brand-pages";
+import { BRAND_PAGES, getBrandPageContent } from "@/config/brand-pages";
+import { ConteudosRelacionados } from "@/components/ConteudosRelacionados";
+import { posts as postsFixos } from "@/lib/editorial";
 import { ArtigoConteudo } from "@/components/ArtigoConteudo";
 import { caminhoMarca, conteudoMarca } from "@/lib/marcas-core";
 import { carregarPagina } from "@/lib/paginas.functions";
@@ -45,7 +47,22 @@ export const Route = createFileRoute("/$brandSlug")({
       carregarPagina({ data: { caminho: caminhoMarca(params.brandSlug) } }),
       carregarFaq({ data: { tipo: "marca", alvo: params.brandSlug } }),
     ]);
-    return { ...pagina, faq };
+    // FAQ do admin tem prioridade; sem ele, usa a FAQ fixa da marca.
+    const faqFinal = faq.length ? faq : (BRAND_PAGES[params.brandSlug]?.faq ?? []);
+    // Guias do blog que citam a marca (campo `marcas` dos posts fixos).
+    const guias = postsFixos
+      .filter((p) => (p.marcas ?? []).includes(params.brandSlug))
+      .slice(0, 6)
+      .map((p) => ({
+        slug: p.slug,
+        titulo: p.titulo,
+        resumo: p.resumo,
+        categoria: p.categoria,
+        data: p.data,
+        capaUrl: p.imagem.startsWith("/") ? p.imagem : `asset:${p.imagem}`,
+        capaAlt: p.capaAlt ?? p.titulo,
+      }));
+    return { ...pagina, faq: faqFinal, guias };
   },
 
   head: ({ params, loaderData }) => {
@@ -177,7 +194,7 @@ function BrandPage() {
 }
 
 function BrandContent({ marca }: { marca: Brand }) {
-  const { blocos, faq } = Route.useLoaderData();
+  const { blocos, faq, guias } = Route.useLoaderData();
   const conteudo = conteudoMarca(
     getBrandPageContent(marca.slug, marca.nome, marca.totalProdutos),
     blocos,
@@ -414,6 +431,13 @@ function BrandContent({ marca }: { marca: Brand }) {
               </>
             )}
           </div>
+
+          <ConteudosRelacionados
+            slugPost={`marca:${marca.slug}`}
+            posts={guias}
+            titulo={`Guias que citam ${marca.nome}`}
+            className="mt-16 border-t border-border pt-10"
+          />
 
           <FaqSecao itens={faq} className="mt-16 border-t border-border pt-10" />
         </div>
