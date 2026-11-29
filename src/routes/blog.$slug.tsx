@@ -16,6 +16,7 @@ import { FaqSecao } from "@/components/FaqSecao";
 import { faqLd } from "@/lib/faq-core";
 import { carregarFaq } from "@/lib/faq.functions";
 import { formatDate, posts } from "@/lib/editorial";
+import { autorPorNome } from "@/config/autores";
 import { dividirNoMarcador } from "@/lib/sanitize";
 
 
@@ -135,7 +136,8 @@ function PostPage() {
         <h1 className="mt-2 text-3xl font-bold uppercase sm:text-4xl">{post.titulo}</h1>
         <p className="mt-3 text-sm text-muted-foreground">
           {formatDate(post.data)}
-          {post.autor ? ` · ${post.autor}` : ""}
+          {post.autor ? ` · por ${post.autor}` : ""}
+          {autorPorNome(post.autor)?.assinatura ? `, ${autorPorNome(post.autor)?.assinatura}` : ""}
         </p>
         <img
           src={resolverCapa(post.capaUrl)}

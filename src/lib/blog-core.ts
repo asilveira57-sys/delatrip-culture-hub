@@ -1,6 +1,7 @@
 import { imageForKey, posts as postsJson } from "@/lib/editorial";
 import { sanitizarHtml } from "@/lib/sanitize";
 import { SITE_URL } from "@/lib/seo";
+import { autorPorNome, nomeDoAutor } from "@/config/autores";
 
 export const CATEGORIAS_POST = [
   "Cultura",
@@ -124,10 +125,11 @@ export function postsFallback(): PostPublico[] {
     titulo: p.titulo,
     resumo: p.resumo,
     conteudoHtml: markdownSimplesParaHtml(p.conteudo),
-    capaUrl: `asset:${p.imagem}`,
+    // "/blog/arquivo.webp" = capa própria em public/; senão, chave de imagem local.
+    capaUrl: p.imagem.startsWith("/") ? p.imagem : `asset:${p.imagem}`,
     capaAlt: p.titulo,
     categoria: p.categoria,
-    autor: p.autor ?? "DeLaTrip",
+    autor: nomeDoAutor(p.autor) ?? "DeLaTrip",
     data: p.data,
     atualizado: p.atualizado ?? null,
     seoTitulo: null,
@@ -187,7 +189,11 @@ export function artigoLd(
     ...(keywords.length ? { keywords } : {}),
     articleSection: post.categoria,
     inLanguage: "pt-BR",
-    author: { "@type": "Organization", name: post.autor ?? "DeLaTrip" },
+    // Mascote assina o texto, mas a autoria no schema é da própria DeLaTrip.
+    author:
+      !post.autor || autorPorNome(post.autor)?.mascote
+        ? { "@type": "Organization", "@id": `${SITE_URL}/#organizacao`, name: "DeLaTrip", url: SITE_URL }
+        : { "@type": "Organization", name: post.autor },
     publisher: { "@type": "Organization", "@id": `${SITE_URL}/#organizacao`, name: "DeLaTrip", url: SITE_URL },
     mainEntityOfPage: { "@type": "WebPage", "@id": opcoes.url },
     isAccessibleForFree: true,
