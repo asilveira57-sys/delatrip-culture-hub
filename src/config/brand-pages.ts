@@ -159,12 +159,12 @@ export const BRAND_PAGES: Record<string, BrandPageOverride> = {
       },
       {
         titulo: "Gizeh Black",
-        descricao: "Livreto preto com fecho magnético escondido, que mantém as folhas fechadas no bolso.",
+        descricao:
+          "Livreto preto com fecho magnético escondido, que mantém as folhas fechadas no bolso.",
       },
       {
         titulo: "Mais de 100 anos",
-        descricao:
-          "Fundada em Colônia em 1920. Desde os anos 1990, é do mesmo grupo da Mascotte.",
+        descricao: "Fundada em Colônia em 1920. Desde os anos 1990, é do mesmo grupo da Mascotte.",
       },
     ],
     pais: "Alemanha",
@@ -203,7 +203,7 @@ export const BRAND_PAGES: Record<string, BrandPageOverride> = {
     sobre: [
       "A Bem Bolado é uma marca brasileira, de São Paulo, criada na década de 2010, quando quase não havia marcas nacionais de seda. Hoje faz parte do Grupo Bem Bolado, que reúne quatro marcas, e divide as prateleiras com outras nacionais, como Papelito, aLeda e A Piteira.",
       "A marca é conhecida pela presença na música e no carnaval: patrocina blocos, eventos com artistas e o selo Podpah Records. Também lançou roupas de cânhamo e algodão orgânico.",
-      "As sedas vêm em três linhas principais. A POP é a branca, em 1¼ e king size, com edição Pink colorida com pigmento alimentício. A Brown é de papel naturalmente marrom, sem cloro, e foi relançada com a campanha \"Naturalmente Brown\". A Premium completa o trio.",
+      'As sedas vêm em três linhas principais. A POP é a branca, em 1¼ e king size, com edição Pink colorida com pigmento alimentício. A Brown é de papel naturalmente marrom, sem cloro, e foi relançada com a campanha "Naturalmente Brown". A Premium completa o trio.',
       "O ponto forte do catálogo são as piteiras de papel, nos tamanhos Slim, Large, Extra Large, Super Large e Hiper Large, inclusive a linha Girls in Green. Há ainda filtros Clássico, POP, Brown e de menta, cones POP em cartuchos de três e dichavadores de alumínio, zinco e policarbonato.",
     ],
     destaques: [
@@ -214,12 +214,12 @@ export const BRAND_PAGES: Record<string, BrandPageOverride> = {
       },
       {
         titulo: "Linha Brown",
-        descricao: "Seda e piteira de papel naturalmente marrom, sem cloro e sem aditivos químicos.",
+        descricao:
+          "Seda e piteira de papel naturalmente marrom, sem cloro e sem aditivos químicos.",
       },
       {
         titulo: "Marca nacional",
-        descricao:
-          "Feita para o mercado brasileiro, com presença em headshops do país inteiro.",
+        descricao: "Feita para o mercado brasileiro, com presença em headshops do país inteiro.",
       },
     ],
     pais: "Brasil",
@@ -243,7 +243,8 @@ export const BRAND_PAGES: Record<string, BrandPageOverride> = {
       },
       {
         pergunta: "A Bem Bolado faz cone?",
-        resposta: "Sim. Os cones POP vêm em cartuchos com três unidades, nas versões branca e brown.",
+        resposta:
+          "Sim. Os cones POP vêm em cartuchos com três unidades, nas versões branca e brown.",
       },
     ],
   },
@@ -261,7 +262,8 @@ export const BRAND_PAGES: Record<string, BrandPageOverride> = {
     destaques: [
       {
         titulo: "Papel não branqueado",
-        descricao: "Sem cloro e sem corante, com goma vegetal. É o que dá a cor marrom-clara à seda.",
+        descricao:
+          "Sem cloro e sem corante, com goma vegetal. É o que dá a cor marrom-clara à seda.",
       },
       {
         titulo: "Feita em Alcoy",
@@ -269,7 +271,8 @@ export const BRAND_PAGES: Record<string, BrandPageOverride> = {
       },
       {
         titulo: "Linha completa",
-        descricao: "Sedas, cones, piteiras, bandejas, cinzeiros e o carregador de cones Cone Loader.",
+        descricao:
+          "Sedas, cones, piteiras, bandejas, cinzeiros e o carregador de cones Cone Loader.",
       },
     ],
     pais: "EUA (fabricada na Espanha)",
@@ -295,7 +298,8 @@ export const BRAND_PAGES: Record<string, BrandPageOverride> = {
       },
       {
         pergunta: "O que é o RAW Cone Loader?",
-        resposta: "É um carregador que enche vários cones de uma vez, usado por quem prepara muitos cones.",
+        resposta:
+          "É um carregador que enche vários cones de uma vez, usado por quem prepara muitos cones.",
       },
     ],
   },
@@ -313,7 +317,8 @@ export const BRAND_PAGES: Record<string, BrandPageOverride> = {
     destaques: [
       {
         titulo: "Cor indica o papel",
-        descricao: "Brown, Deluxe, Master, Red e Gold: cada embalagem corresponde a um tipo de seda.",
+        descricao:
+          "Brown, Deluxe, Master, Red e Gold: cada embalagem corresponde a um tipo de seda.",
       },
       {
         titulo: "Smoking Brown",
@@ -321,7 +326,8 @@ export const BRAND_PAGES: Record<string, BrandPageOverride> = {
       },
       {
         titulo: "Filtros variados",
-        descricao: "Classic, Brown, Menthol, biodegradável, Ultra Slim e carvão, em vários comprimentos.",
+        descricao:
+          "Classic, Brown, Menthol, biodegradável, Ultra Slim e carvão, em vários comprimentos.",
       },
     ],
     pais: "Espanha",
@@ -342,12 +348,274 @@ export const BRAND_PAGES: Record<string, BrandPageOverride> = {
       },
       {
         pergunta: "A Smoking faz cone?",
-        resposta: "Sim. Os cones Smoking Deluxe vêm em 1¼, com seis unidades, e em king size, com três.",
+        resposta:
+          "Sim. Os cones Smoking Deluxe vêm em 1¼, com seis unidades, e em king size, com três.",
       },
       {
         pergunta: "Quem fabrica a seda Smoking?",
         resposta:
           "A Miquel y Costas & Miquel, uma das maiores fabricantes de papel para cigarro do mundo, que também produz Bambú e Pure Hemp.",
+      },
+    ],
+  },
+  papelito: {
+    eyebrow: "Marca brasileira",
+    headline: "Papelito: sedas brasileiras do livreto amarelo",
+    resumo:
+      "Marca nacional de sedas, piteiras e filtros, com linhas Tradicional, Brown, Insane, Pink, Alfafa e Hemp, do 1¼ ao king size com tips.",
+    sobre: [
+      "A Papelito é uma marca brasileira de seda vendida há muitos anos no país e reconhecida de longe pelo amarelo do livreto. Em 2026 a marca passou por uma nova identidade visual, premiada no iF Design Award, que reforça a produção nacional e o jeito direto de falar com quem fuma.",
+      "A linha Tradicional é a seda branca clássica, em 1¼, king size, versão longa e king size com tips. A Brown é de papel não branqueado e tem a maior variedade de tamanhos, incluindo as versões Slim. A Insane, nas cores branca e brown, a Pink, a Alfafa Verde e a Hemp (de cânhamo) completam as sedas.",
+      "Nas piteiras de papel, a Papelito tem a Tradicional, a Biodegradável Slim e as Large e Ultra Large Duplas, que vêm em folhas maiores para dobrar duas vezes. Há também filtros Tradicional 6 mm, Slim Longo e Ultra Longo, e o Tubelito, tubo para guardar o cigarro já enrolado.",
+    ],
+    destaques: [
+      {
+        titulo: "Marca nacional",
+        descricao: "Produção brasileira e presença em tabacarias do país inteiro há muitos anos.",
+      },
+      {
+        titulo: "Muitos tamanhos",
+        descricao:
+          "Do 1¼ ao king size, com versões slim, longa e king size com tips na mesma linha.",
+      },
+      {
+        titulo: "Piteiras duplas",
+        descricao:
+          "Large e Ultra Large Dupla, com folha maior, para quem gosta de piteira mais firme.",
+      },
+    ],
+    pais: "Brasil",
+    seoTitle: "Papelito: sedas Tradicional, Brown, Insane e piteiras | DeLaTrip",
+    seoDescription:
+      "Conheça a Papelito, marca brasileira de sedas: linhas Tradicional, Brown, Insane, Pink, Alfafa e Hemp, piteiras duplas, filtros e o tubo Tubelito.",
+    faq: [
+      {
+        pergunta: "A Papelito é uma marca brasileira?",
+        resposta:
+          "Sim. É uma das marcas de seda nacionais mais conhecidas, com o livreto amarelo como marca registrada.",
+      },
+      {
+        pergunta: "Qual a diferença entre Papelito Tradicional e Brown?",
+        resposta:
+          "A Tradicional é de papel branco. A Brown é de papel não branqueado, de cor marrom-clara.",
+      },
+      {
+        pergunta: "O que é a piteira Papelito Dupla?",
+        resposta:
+          "É a piteira de papel com folha maior, nas versões Large e Ultra Large, que permite dobrar mais vezes e deixa a piteira mais firme.",
+      },
+      {
+        pergunta: "O que é o Tubelito?",
+        resposta: "É um tubo da Papelito para guardar e levar o cigarro já enrolado sem amassar.",
+      },
+    ],
+  },
+  squadafum: {
+    eyebrow: "Marca brasileira",
+    headline: "Squadafum: acessórios de silicone, vidro e metal",
+    resumo:
+      "Marca brasileira criada por três amigos de infância, com bongs, cuias e potes de silicone, cinzeiros, bandejas, potes ultravioleta e peças para bong.",
+    sobre: [
+      "A Squadafum é uma marca brasileira fundada por três amigos de infância. Hoje tem mais de 70 produtos, vendidos também fora do país.",
+      "O silicone é o ponto forte: cuias, potes de 10, 13 e 25 ml (o de 25 ml com divisória), cinzeiros redondos e quadrados, inclusive nas versões tie dye, e a cuia feita em parceria com a Girls in Green.",
+      "Para quem usa bong, a Squadafum tem modelos de vidro com percolador e gelo, bowls de 14 mm, quartz banger, domeless, carb caps de cerâmica e quartzo e o dabber de vidro. Os potes ultravioleta, de 50 ml a 1 litro, usam vidro escuro que bloqueia a luz visível e ajudam a conservar ervas.",
+      "Completam a linha as bandejas de metal em dois tamanhos, os pipes de alumínio Classic e Heat Cooler, dichavadores, tubos mocó, a piteira de vidro e a seda king size slim da marca.",
+    ],
+    destaques: [
+      {
+        titulo: "Silicone",
+        descricao:
+          "Cuias, potes e cinzeiros que não quebram, aguentam calor e são fáceis de lavar.",
+      },
+      {
+        titulo: "Peças para bong",
+        descricao:
+          "Bowls de 14 mm, quartz banger, domeless, carb caps e dabber para montar ou repor.",
+      },
+      {
+        titulo: "Potes ultravioleta",
+        descricao: "Vidro escuro que bloqueia a luz visível, em tamanhos de 50 ml a 1 litro.",
+      },
+    ],
+    pais: "Brasil",
+    seoTitle: "Squadafum: cuias e potes de silicone, bongs e potes UV | DeLaTrip",
+    seoDescription:
+      "Conheça a Squadafum, marca brasileira de acessórios: cuias, potes e cinzeiros de silicone, bongs, peças de 14 mm, potes ultravioleta e bandejas de metal.",
+    faq: [
+      {
+        pergunta: "A Squadafum é uma marca brasileira?",
+        resposta:
+          "Sim. Foi fundada no Brasil por três amigos de infância e hoje também vende para outros países.",
+      },
+      {
+        pergunta: "Para que serve o pote ultravioleta da Squadafum?",
+        resposta:
+          "O vidro escuro bloqueia a luz visível, que degrada ervas e tabaco com o tempo. Com a tampa de rosca, o pote também segura umidade e cheiro.",
+      },
+      {
+        pergunta: "As peças de bong da Squadafum servem em qualquer bong?",
+        resposta:
+          "Servem nos bongs com junta de 14 mm, o padrão mais comum. Confira se a peça é macho ou fêmea antes de comprar.",
+      },
+      {
+        pergunta: "Cuia de silicone pode ir na água quente?",
+        resposta:
+          "Pode. O silicone aguenta calor e não quebra, então dá para lavar com água quente e detergente neutro.",
+      },
+    ],
+  },
+  ocb: {
+    eyebrow: "Marca francesa · desde 1918",
+    headline: "OCB: sedas francesas desde 1918",
+    resumo:
+      "OCB vem de Odet, Cascadec e Bolloré: o rio, a fábrica e a família que criaram a marca na Bretanha, em 1918. Tem sedas Premium, Ultimate, Virgin, Organic e X-Pert, filtros e máquinas de enrolar.",
+    sobre: [
+      "A história da OCB começa em 1822, quando a família Bolloré abriu um moinho de papel às margens do rio Odet, na Bretanha, no noroeste da França. Em 1893, a produção foi para uma fábrica nova em Cascadec, e foi ali que a marca nasceu, em 1918. O nome junta as três origens: Odet, Cascadec e Bolloré.",
+      "A OCB virou a seda mais vendida da França nas décadas seguintes. Em 2000, a marca passou para a Republic Technologies, grupo que também fabrica outras sedas e filtros e vende OCB em vários países.",
+      "No catálogo, a linha Premium é a clássica, de livreto preto. A Ultimate é a mais fina, a Virgin é de papel não branqueado e a Organic é de cânhamo orgânico. A X-Pert completa as sedas. Elas vêm em 1¼, king size slim, king size com tips ou com filtros e em rolo de 4 metros.",
+      "A OCB também é forte em filtros: Slim de 6 mm, Long Slim, Ultra Long, Regular de 7,5 mm, Menthol, Ecológico, Slim Gommed (com cola, que fixa na seda) e X-Pert Extra Slim de 5,2 mm. Há ainda a máquina de enrolar automática de 78 mm e isqueiros recarregáveis.",
+    ],
+    destaques: [
+      {
+        titulo: "Mais de 100 anos",
+        descricao: "Marca criada em 1918 na Bretanha, a partir de um moinho de papel de 1822.",
+      },
+      {
+        titulo: "Filtros para cada gosto",
+        descricao:
+          "Do Extra Slim de 5,2 mm ao Regular de 7,5 mm, com versões longas, mentoladas e com cola.",
+      },
+      {
+        titulo: "Linha Virgin",
+        descricao: "Seda de papel não branqueado, para quem prefere papel natural.",
+      },
+    ],
+    pais: "França",
+    fundacao: "1918",
+    seoTitle: "OCB: sedas Premium, Ultimate, Virgin, Organic e filtros | DeLaTrip",
+    seoDescription:
+      "História da OCB, marca francesa criada em 1918, e o catálogo: sedas Premium, Ultimate, Virgin, Organic e X-Pert, filtros de 5,2 a 7,5 mm e bolador.",
+    faq: [
+      {
+        pergunta: "O que significa OCB?",
+        resposta:
+          "Odet, Cascadec e Bolloré: o rio onde ficava o primeiro moinho, a fábrica onde a marca nasceu e a família que a criou, na Bretanha, França.",
+      },
+      {
+        pergunta: "Qual a diferença entre OCB Premium, Ultimate e Virgin?",
+        resposta:
+          "A Premium é a seda clássica, de livreto preto. A Ultimate é a mais fina da marca. A Virgin é de papel não branqueado.",
+      },
+      {
+        pergunta: "Quais os tamanhos de filtro OCB?",
+        resposta:
+          "Extra Slim de 5,2 mm, Slim de 6 mm (em versões curta, longa e ultra longa) e Regular de 7,5 mm.",
+      },
+      {
+        pergunta: "O que é o filtro OCB Slim Gommed?",
+        resposta:
+          "É o filtro slim de 6 mm com uma faixa de cola, que gruda na seda e não escorrega na hora de enrolar.",
+      },
+    ],
+  },
+  "g-rollz": {
+    eyebrow: "Marca de Amsterdã",
+    headline: "G-Rollz: blunts, cones e bandejas com humor",
+    resumo:
+      "Marca de Amsterdã conhecida pelas embalagens bem-humoradas. Tem blunts de cânhamo com sabor, com terpenos e de erva-mate, cones, bandejas de metal e tubos.",
+    sobre: [
+      "A G-Rollz vem de Amsterdã, na Holanda, e ficou conhecida pelas embalagens com humor: personagens famosos redesenhados como animais, num estilo próprio. A mesma linguagem aparece nas bandejas, latas e tubos da marca.",
+      "O carro-chefe são as blunts. A linha principal tem sabores como Blueberry, Mango Pulp, Russian Cream e Strawberry Pop. A Terpene usa terpenos, os compostos de aroma das plantas, em versões como Natural OGK, Watermelon e Rose. A Yerba Mate é feita de erva-mate, em vez de cânhamo.",
+      "A G-Rollz também tem cones, como o Berry Blue da colaboração com a Apes, bandejas de metal pequenas e médias, inclusive a coleção com a dupla Cheech & Chong, latas-estojo e tubos para guardar o cigarro enrolado.",
+    ],
+    destaques: [
+      {
+        titulo: "Blunts de sabor",
+        descricao: "Mais de 30 opções no catálogo, entre frutas, terpenos e erva-mate.",
+      },
+      {
+        titulo: "Blunts de erva-mate",
+        descricao: "Uma alternativa à blunt de cânhamo, com sabor e queima diferentes.",
+      },
+      {
+        titulo: "Collabs",
+        descricao:
+          "Bandejas com Cheech & Chong e cones com a Apes, no estilo de ilustração da marca.",
+      },
+    ],
+    pais: "Holanda",
+    seoTitle: "G-Rollz: blunts de sabor, terpenos, erva-mate e bandejas | DeLaTrip",
+    seoDescription:
+      "Conheça a G-Rollz, marca de Amsterdã: blunts de sabor, com terpenos e de erva-mate, cones, bandejas de metal da coleção Cheech & Chong, latas e tubos.",
+    faq: [
+      {
+        pergunta: "A G-Rollz é de onde?",
+        resposta:
+          "De Amsterdã, na Holanda. A marca é conhecida pelas embalagens ilustradas e bem-humoradas.",
+      },
+      {
+        pergunta: "O que é a blunt G-Rollz Terpene?",
+        resposta:
+          "É a blunt aromatizada com terpenos, compostos naturais de aroma das plantas, em sabores como Natural OGK, Watermelon e Rose.",
+      },
+      {
+        pergunta: "Blunt de erva-mate é diferente da de cânhamo?",
+        resposta:
+          "Sim. A folha é feita de erva-mate, com sabor e queima próprios. Na G-Rollz, ela vem em versões como Natural OGK e Purple Haze.",
+      },
+      {
+        pergunta: "Quantas blunts vêm no pacote G-Rollz?",
+        resposta:
+          "Depende da linha: a maioria vem com 2 unidades por pacote, e algumas linhas vêm com 4.",
+      },
+    ],
+  },
+  sadhu: {
+    eyebrow: "Sedas e acessórios",
+    headline: "Sadhu: sedas Morning, Evening e Night e acessórios",
+    resumo:
+      "As sedas Sadhu são organizadas por momento do dia: Morning, Evening e Night. A marca também tem cuias e cinzeiros de silicone, tesouras, piteiras de vidro, potes UV e isqueiros.",
+    sobre: [
+      "A Sadhu organiza as sedas pelo momento do dia, em três linhas: Morning, Evening e Night. A Morning tem a versão Silver em king size, a Evening tem uma versão Brown e a Night aparece também na linha Black, de livreto preto. Há 1¼, king size e versões longas, e algumas trazem tips no livreto.",
+      "Os filtros seguem a mesma divisão (Morning Slim, Evening Eco Slim e Night Longo Slim), e os kits Spliff juntam seda e filtro da mesma linha.",
+      "Fora das sedas, a Sadhu tem uma das linhas de acessórios mais completas do catálogo: cuias e mini cuias de silicone em várias cores, cinzeiros de silicone e o automotivo, tesouras de metal, de plástico e de poda, piteiras de vidro achatadas e longas, potes herméticos ultravioleta, máquinas de enrolar de 78 e 110 mm, cases e isqueiros maçarico e Clipper com estampa da marca.",
+    ],
+    destaques: [
+      {
+        titulo: "Morning, Evening, Night",
+        descricao:
+          "Três linhas de seda e filtro, organizadas por momento do dia, em vários tamanhos.",
+      },
+      {
+        titulo: "Silicone",
+        descricao: "Cuias, mini cuias e cinzeiros em várias cores, inclusive tie dye e neon.",
+      },
+      {
+        titulo: "Tesouras",
+        descricao: "Metal, plástico e de poda com trava, avulsas ou em kit com cuia.",
+      },
+    ],
+    seoTitle: "Sadhu: sedas Morning, Evening e Night, cuias e tesouras | DeLaTrip",
+    seoDescription:
+      "Conheça a Sadhu: sedas e filtros das linhas Morning, Evening e Night, kits Spliff, cuias e cinzeiros de silicone, tesouras, piteiras de vidro e potes UV.",
+    faq: [
+      {
+        pergunta: "Qual a diferença entre Sadhu Morning, Evening e Night?",
+        resposta:
+          "São as três linhas de seda e filtro da marca, nomeadas pelo momento do dia. A Evening tem versão Brown e a Night tem versão Black, de livreto preto. Confira a descrição de cada produto para ver o papel.",
+      },
+      {
+        pergunta: "O que é o kit Sadhu Spliff?",
+        resposta: "É um kit com seda e filtro da mesma linha, nas versões Evening e Night.",
+      },
+      {
+        pergunta: "A Sadhu tem cinzeiro para carro?",
+        resposta:
+          "Tem. O cinzeiro automotivo Sadhu encaixa no porta-copos e existe em plástico e em silicone.",
+      },
+      {
+        pergunta: "Quais os tamanhos da máquina de enrolar Sadhu?",
+        resposta: "78 mm, para sedas 1¼, e 110 mm, para sedas king size.",
       },
     ],
   },
